@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://getaivi.app">
-    <img alt="Aivi icon" width="128" src="https://github.com/user-attachments/assets/a7040ecb-c933-43b6-bf55-1d07d8c1781e" />
+    <img alt="Aivi icon" width="128" src="docs/icon.png" />
   </a>
 </p>
 
